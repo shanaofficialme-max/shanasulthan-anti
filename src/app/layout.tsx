@@ -4,6 +4,7 @@ import {
   JetBrains_Mono,
   Plus_Jakarta_Sans,
 } from 'next/font/google';
+import { getSiteUrl } from '@/lib/siteUrl';
 import './globals.css';
 
 const instrumentSerif = Instrument_Serif({
@@ -28,7 +29,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: 'swap',
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://shanasulthan.com';
+const siteUrl = getSiteUrl();
 
 export const viewport: Viewport = {
   themeColor: '#07152E',

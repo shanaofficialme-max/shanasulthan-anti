@@ -1,15 +1,13 @@
 import type { MetadataRoute } from 'next';
+import { getSiteUrl } from '@/lib/siteUrl';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://shanasulthan.com').replace(
-    /\/$/,
-    '',
-  );
+  const siteUrl = getSiteUrl();
 
   return [
     {
       url: `${siteUrl}/`,
-      lastModified: new Date('2026-12-17'),
+      lastModified: new Date('2026-12-18'),
       changeFrequency: 'weekly',
       priority: 1.0,
     },
