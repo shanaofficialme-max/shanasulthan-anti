@@ -8,7 +8,7 @@ export default defineConfig({
   basePath: '/studio',
   name: 'shana-sulthan-portfolio',
   title: 'Shana Sulthan Portfolio CMS',
-  projectId: projectId || 'demo-project-id',
+  projectId,
   dataset,
   schema,
   plugins: [

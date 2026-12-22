@@ -154,7 +154,7 @@ export async function getHomepageData(): Promise<HomepageData> {
           description: proj.description || '',
           imageUrl:
             urlForImage(proj.image as Parameters<typeof urlForImage>[0]) ||
-            fb.projects[idx % fb.projects.length].imageUrl,
+            fb.projects[idx % fb.projects.length]?.imageUrl,
           imageAlt: proj.imageAlt || proj.title || 'Project preview',
           projectUrl: proj.projectUrl,
           deliverables: proj.deliverables || [],

@@ -99,7 +99,7 @@ export interface ProjectItem {
   title: string;
   category: string;
   description: string;
-  imageUrl: string;
+  imageUrl?: string;
   imageAlt: string;
   projectUrl?: string;
   deliverables: string[];

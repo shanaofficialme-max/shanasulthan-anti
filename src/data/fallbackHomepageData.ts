@@ -125,8 +125,8 @@ export const fallbackHomepageData: HomepageData = {
       'My approach rests on one belief: creativity makes people stop and look, but strategy and data make them take action. Every piece of content is planned with purpose, written to hold attention, and refined around real-world results.',
       'I work across SEO, social media marketing, content creation, content strategy, performance marketing, and Meta advertising — partnering closely with founders, local businesses, and personal brands who want focused execution.',
     ],
-    portraitUrl: '/images/shana-sulthan-workspace.webp',
-    portraitAlt: 'Shana Sulthan seated at her digital marketing workspace',
+    portraitUrl: '/images/shana-sulthan-editorial.jpg',
+    portraitAlt: 'Shana Sulthan — Digital Marketing Strategist in Malappuram, Kerala',
     pillars: [
       {
         title: 'Data-Driven Thinking',
@@ -218,8 +218,7 @@ export const fallbackHomepageData: HomepageData = {
       category: 'Search Engine Optimization',
       description:
         'CMS-ready showcase slot for client SEO engagements — combining keyword architecture, Google Business Profile structure, and search-focused landing copy. Ready to populate with published client case studies in Sanity Studio.',
-      imageUrl: '/images/shana-sulthan-strategy-desk.webp',
-      imageAlt: 'Shana Sulthan analyzing digital marketing strategy and SEO growth on laptop',
+      imageAlt: 'Local Search and SEO Architecture framework preview',
       deliverables: ['Keyword Strategy', 'Technical Audit', 'Local Visibility'],
       isShowcaseTemplate: true,
     },
@@ -229,8 +228,7 @@ export const fallbackHomepageData: HomepageData = {
       category: 'Social Media & Content',
       description:
         'CMS-ready showcase slot for brand content systems — pairing platform-native Reels concepts, consistent visual storytelling, and conversion-focused captions. Manage and publish live client work directly via Sanity.',
-      imageUrl: '/images/shana-sulthan-marketing-hub.webp',
-      imageAlt: 'Shana Sulthan working with SEO, Social Media, Content, and Growth strategy board',
+      imageAlt: 'Social Media and Content Calendar system preview',
       deliverables: ['Content Calendar', 'Visual Direction', 'Caption Copywriting'],
       isShowcaseTemplate: true,
     },
@@ -240,8 +238,7 @@ export const fallbackHomepageData: HomepageData = {
       category: 'Performance & Meta Ads',
       description:
         'CMS-ready showcase slot for paid acquisition campaigns — structured around audience testing, clear landing page messaging, and measurable lead generation. Add real campaign links and visuals in Sanity anytime.',
-      imageUrl: '/images/shana-sulthan-laptop.jpg',
-      imageAlt: 'Shana Sulthan reviewing digital marketing campaign performance on laptop',
+      imageAlt: 'Meta Ads and Performance Marketing campaign preview',
       deliverables: ['Meta Ad Creatives', 'Audience Testing', 'Conversion Tracking'],
       isShowcaseTemplate: true,
     },
@@ -382,7 +379,7 @@ export const fallbackHomepageData: HomepageData = {
       'Digital Marketing Consultant',
       'Shana Sulthan',
     ],
-    ogImageUrl: '/images/shana-sulthan-workspace.webp',
+    ogImageUrl: '/images/shana-sulthan-editorial.jpg',
     ogImageAlt: 'Shana Sulthan — Digital Marketing Strategist in Malappuram',
   },
 };

@@ -35,39 +35,45 @@ export function BlogSection({ posts }: BlogSectionProps) {
           </a>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-7 md:grid-cols-2">
           {posts.map((post) => (
             <article
               key={post.id}
-              className="machined-card group flex flex-col overflow-hidden rounded-3xl sm:flex-row"
+              className="machined-card group flex flex-col overflow-hidden rounded-3xl"
             >
-              <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-[#0B1D3A] sm:aspect-auto sm:w-44 md:w-48">
-                <Image
-                  src={post.imageUrl}
-                  alt={post.imageAlt}
-                  fill
-                  sizes="(max-width: 640px) 100vw, 192px"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
+              <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-[#0B1D3A]">
+                <a
+                  href={post.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block h-full w-full focus-visible:outline-none"
+                >
+                  <span className="sr-only">Read {post.title}</span>
+                  <Image
+                    src={post.imageUrl}
+                    alt={post.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                </a>
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B1D3A]/60 via-transparent to-transparent"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B1D3A]/75 via-transparent to-transparent"
                 />
+                <span className="pointer-events-none absolute bottom-3.5 left-4 rounded-full border border-white/15 bg-[#07152E]/85 px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-wider text-[#78B7FF] backdrop-blur-md">
+                  {post.category}
+                </span>
               </div>
 
               <div className="flex flex-1 flex-col justify-between p-6">
                 <div>
-                  <div className="flex flex-wrap items-center gap-3 text-xs text-[#AAB8CC]">
-                    <span className="rounded-full bg-[#3987F7]/18 px-2.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-[#78B7FF]">
-                      {post.category}
-                    </span>
-                    <span className="inline-flex items-center gap-1.5">
-                      <Calendar className="h-3.5 w-3.5 text-[#78B7FF]" aria-hidden="true" />
-                      <time dateTime={post.publishedAt}>{post.displayDate}</time>
-                    </span>
+                  <div className="flex items-center gap-1.5 text-xs text-[#AAB8CC]">
+                    <Calendar className="h-3.5 w-3.5 text-[#78B7FF]" aria-hidden="true" />
+                    <time dateTime={post.publishedAt}>{post.displayDate}</time>
                   </div>
 
-                  <h3 className="mt-3 text-lg font-semibold leading-snug text-[#F5F7FC] transition-colors group-hover:text-[#78B7FF]">
+                  <h3 className="mt-3 text-xl font-semibold leading-snug text-[#F5F7FC] transition-colors group-hover:text-[#78B7FF]">
                     <a
                       href={post.url}
                       target="_blank"
@@ -82,7 +88,7 @@ export function BlogSection({ posts }: BlogSectionProps) {
                   </p>
                 </div>
 
-                <div className="mt-5 pt-2">
+                <div className="mt-5 border-t border-white/10 pt-4">
                   <a
                     href={post.url}
                     target="_blank"

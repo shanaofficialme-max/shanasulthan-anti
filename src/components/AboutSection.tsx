@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { BarChart3, Layers, Sparkles, Wrench } from 'lucide-react';
+import { BarChart3, Layers, PenTool, Wrench } from 'lucide-react';
 import type { AboutSectionData } from '@/types/homepage';
 import { RevealSection } from './RevealSection';
 import { SectionHeader } from './SectionHeader';
@@ -9,7 +9,7 @@ interface AboutSectionProps {
   data: AboutSectionData;
 }
 
-const pillarIcons = [BarChart3, Sparkles, Layers];
+const pillarIcons = [BarChart3, PenTool, Layers];
 
 export function AboutSection({ data }: AboutSectionProps) {
   return (
@@ -61,13 +61,13 @@ export function AboutSection({ data }: AboutSectionProps) {
           {/* Portrait & Studio Frame */}
           <div className="lg:order-1 lg:col-span-5">
             <div className="machined-card overflow-hidden rounded-3xl p-3">
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#07152E]">
+              <div className="relative aspect-[4/4] w-full overflow-hidden rounded-2xl bg-[#07152E]">
                 <Image
                   src={data.portraitUrl}
                   alt={data.portraitAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover object-center"
+                  className="object-cover object-top"
                 />
                 <div
                   aria-hidden="true"

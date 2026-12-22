@@ -33,8 +33,6 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [
         {
           url: seo.ogImageUrl,
-          width: 1024,
-          height: 683,
           alt: seo.ogImageAlt,
         },
       ],

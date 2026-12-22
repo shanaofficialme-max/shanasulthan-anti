@@ -9,7 +9,6 @@ import {
   PenTool,
   Search,
   Share2,
-  Sparkles,
   Target,
   TrendingUp,
 } from 'lucide-react';
@@ -125,7 +124,7 @@ export function OrbitHero({ data }: OrbitHeroProps) {
                   </textPath>
                 </text>
               </svg>
-              <Sparkles className="absolute h-4 w-4 text-[#78B7FF]" />
+              <Compass className="absolute h-4 w-4 text-[#78B7FF]" />
             </div>
 
             {/* Orbital Stage Container */}
@@ -211,7 +210,7 @@ export function OrbitHero({ data }: OrbitHeroProps) {
                 >
                   {cards.map((card, index) => {
                     const angle = (360 / cards.length) * index;
-                    const Icon = iconMap[card.icon] || Sparkles;
+                    const Icon = iconMap[card.icon] || Compass;
 
                     return (
                       <div
@@ -280,7 +279,7 @@ export function OrbitHero({ data }: OrbitHeroProps) {
             {/* Mobile-optimized lightweight glass cards strip */}
             <div className="mt-5 grid w-full max-w-md grid-cols-2 gap-2.5 sm:hidden">
               {cards.slice(0, 4).map((card) => {
-                const Icon = iconMap[card.icon] || Sparkles;
+                const Icon = iconMap[card.icon] || Compass;
                 return (
                   <div
                     key={card.label}
